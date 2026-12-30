@@ -7,4 +7,4 @@ jobs:
   ping:
     runs-on: ubuntu-latest
     steps:
-      - run: curl -s -A "Mozilla/5.0" https://onrender.com
+      - run: curl -s -A "Mozilla/5.0" https://movie-bot-5y8j.onrender.com
